@@ -3,12 +3,12 @@
 %define		kaname		print-manager
 Summary:	Print manager
 Name:		kp6-%{kaname}
-Version:	6.8.2
+Version:	6.8.3
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications
 Source0:	http://download.kde.org/stable/plasma/%{version}/%{kaname}-%{version}.tar.xz
-# Source0-md5:	6834c8f81334d3bd19ef1ed526ec9bbe
+# Source0-md5:	2acd26c8f02a37dbb792513007883815
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	cmake >= 2.8.12
